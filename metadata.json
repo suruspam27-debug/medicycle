@@ -1,0 +1,6 @@
+{
+  "name": "MediCycle",
+  "description": "Personal medicine expiry tracking and responsible disposal management platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+@theme {
+  --color-forest: #214E3D;
+  --color-offwhite: #F8F8F3;
+  --color-charcoal: #252A27;
+  --color-sage: #DCE7DE;
+  --color-amber: #D99A35;
+  --color-softred: #C65B55;
+
+  --font-sans: "Plus Jakarta Sans", "Manrope", system-ui, -apple-system, sans-serif;
+  --font-display: "Manrope", "Plus Jakarta Sans", system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: #F8F8F3;
+    color: #252A27;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+    letter-spacing: -0.015em;
+  }
+}
