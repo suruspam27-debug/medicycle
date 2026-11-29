@@ -65,13 +65,13 @@ export function SignUpPage() {
 
   return (
     <div className="max-w-md mx-auto px-4 py-16">
-      <div className="p-8 bg-white border border-[#DCE7DE] rounded-md shadow-sm space-y-6">
+      <div className="p-8 bg-white dark:bg-[#202923] border border-[#DCE7DE] dark:border-[#354239] rounded-md shadow-sm space-y-6">
         <div className="space-y-2">
           <BrandLogo />
-          <h1 className="font-display text-2xl font-bold text-[#252A27] pt-2">
+          <h1 className="font-display text-2xl font-bold text-[#252A27] dark:text-[#E8EEE9] pt-2">
             Create your MediCycle account
           </h1>
-          <p className="text-sm text-[#252A27]/70">
+          <p className="text-sm text-[#252A27]/70 dark:text-[#A6B2A8]">
             Start tracking home medicine expiry dates and responsible disposal.
           </p>
         </div>
@@ -79,57 +79,63 @@ export function SignUpPage() {
         {!isSupabaseConfigured && <SupabaseSetupNotice />}
 
         {error && (
-          <div className="p-3 rounded-md bg-[#C65B55]/10 border border-[#C65B55]/30 text-sm text-[#9B352F]">
+          <div className="p-3 rounded-md bg-[#C65B55]/10 dark:bg-[#C65B55]/20 border border-[#C65B55]/30 dark:border-[#C65B55]/45 text-sm text-[#9B352F] dark:text-[#F08A84]">
             {error}
           </div>
         )}
 
         {message && (
-          <div className="p-3 rounded-md bg-[#DCE7DE]/60 border border-[#214E3D]/25 text-sm text-[#214E3D]">
+          <div className="p-3 rounded-md bg-[#DCE7DE]/60 dark:bg-[#7BAE8D]/15 border border-[#214E3D]/25 dark:border-[#7BAE8D]/35 text-sm text-[#214E3D] dark:text-[#96C8A7]">
             {message}
           </div>
         )}
 
         <form onSubmit={handleSubmit} className="space-y-4">
           <div>
-            <label className="block text-sm font-medium mb-1">Full Name</label>
+            <label className="block text-sm font-medium text-[#252A27] dark:text-[#E8EEE9] mb-1">
+              Full Name
+            </label>
             <input
               type="text"
               value={fullName}
               onChange={(e) => setFullName(e.target.value)}
               required
-              className="w-full px-3 py-2 text-sm border border-[#DCE7DE] rounded-md focus:outline-none focus:border-[#214E3D]"
+              className="w-full px-3 py-2 text-sm bg-white dark:bg-[#151B18] text-[#252A27] dark:text-[#E8EEE9] placeholder:text-[#252A27]/45 dark:placeholder:text-[#A6B2A8]/60 border border-[#DCE7DE] dark:border-[#354239] rounded-md focus:outline-none focus:border-[#214E3D] dark:focus:border-[#7BAE8D]"
               placeholder="Aarav Patel"
             />
           </div>
 
           <div>
-            <label className="block text-sm font-medium mb-1">Email</label>
+            <label className="block text-sm font-medium text-[#252A27] dark:text-[#E8EEE9] mb-1">
+              Email
+            </label>
             <input
               type="email"
               value={email}
               onChange={(e) => setEmail(e.target.value)}
               required
-              className="w-full px-3 py-2 text-sm border border-[#DCE7DE] rounded-md focus:outline-none focus:border-[#214E3D]"
+              className="w-full px-3 py-2 text-sm bg-white dark:bg-[#151B18] text-[#252A27] dark:text-[#E8EEE9] placeholder:text-[#252A27]/45 dark:placeholder:text-[#A6B2A8]/60 border border-[#DCE7DE] dark:border-[#354239] rounded-md focus:outline-none focus:border-[#214E3D] dark:focus:border-[#7BAE8D]"
               placeholder="you@example.com"
             />
           </div>
 
           <div>
-            <label className="block text-sm font-medium mb-1">Password</label>
+            <label className="block text-sm font-medium text-[#252A27] dark:text-[#E8EEE9] mb-1">
+              Password
+            </label>
             <input
               type="password"
               value={password}
               onChange={(e) => setPassword(e.target.value)}
               required
               minLength={8}
-              className="w-full px-3 py-2 text-sm border border-[#DCE7DE] rounded-md focus:outline-none focus:border-[#214E3D]"
+              className="w-full px-3 py-2 text-sm bg-white dark:bg-[#151B18] text-[#252A27] dark:text-[#E8EEE9] placeholder:text-[#252A27]/45 dark:placeholder:text-[#A6B2A8]/60 border border-[#DCE7DE] dark:border-[#354239] rounded-md focus:outline-none focus:border-[#214E3D] dark:focus:border-[#7BAE8D]"
               placeholder="Minimum 8 characters"
             />
           </div>
 
           <div>
-            <label className="block text-sm font-medium mb-1">
+            <label className="block text-sm font-medium text-[#252A27] dark:text-[#E8EEE9] mb-1">
               Confirm Password
             </label>
             <input
@@ -137,17 +143,20 @@ export function SignUpPage() {
               value={confirmPassword}
               onChange={(e) => setConfirmPassword(e.target.value)}
               required
-              className="w-full px-3 py-2 text-sm border border-[#DCE7DE] rounded-md focus:outline-none focus:border-[#214E3D]"
+              className="w-full px-3 py-2 text-sm bg-white dark:bg-[#151B18] text-[#252A27] dark:text-[#E8EEE9] border border-[#DCE7DE] dark:border-[#354239] rounded-md focus:outline-none focus:border-[#214E3D] dark:focus:border-[#7BAE8D]"
             />
           </div>
 
-          <p className="text-xs text-[#252A27]/65 leading-relaxed">
+          <p className="text-xs text-[#252A27]/65 dark:text-[#A6B2A8] leading-relaxed">
             By creating an account, you agree to our{' '}
-            <Link to="/terms" className="text-[#214E3D] underline">
+            <Link to="/terms" className="text-[#214E3D] dark:text-[#7BAE8D] underline">
               Terms and Conditions
             </Link>{' '}
             and{' '}
-            <Link to="/privacy-policy" className="text-[#214E3D] underline">
+            <Link
+              to="/privacy-policy"
+              className="text-[#214E3D] dark:text-[#7BAE8D] underline"
+            >
               Privacy Policy
             </Link>
             .
@@ -156,15 +165,18 @@ export function SignUpPage() {
           <button
             type="submit"
             disabled={loading || !isSupabaseConfigured}
-            className="w-full py-2.5 text-sm font-medium rounded-md bg-[#214E3D] text-[#F8F8F3] hover:bg-[#193C2F] disabled:opacity-60"
+            className="w-full py-2.5 text-sm font-medium rounded-md bg-[#214E3D] text-[#F8F8F3] hover:bg-[#193C2F] dark:bg-[#7BAE8D] dark:text-[#151B18] dark:hover:bg-[#8DC09F] disabled:opacity-60"
           >
             {loading ? 'Creating account...' : 'Create Account'}
           </button>
         </form>
 
-        <div className="pt-4 border-t border-[#DCE7DE] text-center text-sm text-[#252A27]/70">
+        <div className="pt-4 border-t border-[#DCE7DE] dark:border-[#354239] text-center text-sm text-[#252A27]/70 dark:text-[#A6B2A8]">
           Already have an account?{' '}
-          <Link to="/sign-in" className="font-medium text-[#214E3D] hover:underline">
+          <Link
+            to="/sign-in"
+            className="font-medium text-[#214E3D] dark:text-[#7BAE8D] hover:underline"
+          >
             Sign in
           </Link>
         </div>

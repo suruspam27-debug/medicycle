@@ -1,18 +1,18 @@
 export function PrivacyPolicyPage() {
   return (
     <div className="max-w-4xl mx-auto px-4 sm:px-6 py-16 space-y-8">
-      <div className="space-y-2 border-b border-[#DCE7DE] pb-6">
-        <h1 className="font-display text-3xl font-bold text-[#252A27]">
+      <div className="space-y-2 border-b border-[#DCE7DE] dark:border-[#354239] pb-6">
+        <h1 className="font-display text-3xl font-bold text-[#252A27] dark:text-[#E8EEE9]">
           Privacy Policy
         </h1>
-        <p className="text-xs text-[#252A27]/60">
+        <p className="text-xs text-[#252A27]/60 dark:text-[#A6B2A8]">
           Last updated: November 2026 &middot; Informational policy (not legal advice)
         </p>
       </div>
 
-      <div className="space-y-6 text-sm text-[#252A27]/85 leading-relaxed">
+      <div className="space-y-6 text-sm text-[#252A27]/85 dark:text-[#A6B2A8] leading-relaxed">
         <section className="space-y-2">
-          <h2 className="text-lg font-semibold text-[#252A27]">
+          <h2 className="text-lg font-semibold text-[#252A27] dark:text-[#E8EEE9]">
             1. Information MediCycle Collects
           </h2>
           <p>
@@ -21,7 +21,7 @@ export function PrivacyPolicyPage() {
         </section>
 
         <section className="space-y-2">
-          <h2 className="text-lg font-semibold text-[#252A27]">
+          <h2 className="text-lg font-semibold text-[#252A27] dark:text-[#E8EEE9]">
             2. Why Inventory Information Is Stored
           </h2>
           <p>
@@ -30,7 +30,7 @@ export function PrivacyPolicyPage() {
         </section>
 
         <section className="space-y-2">
-          <h2 className="text-lg font-semibold text-[#252A27]">
+          <h2 className="text-lg font-semibold text-[#252A27] dark:text-[#E8EEE9]">
             3. How User Accounts Are Managed
           </h2>
           <p>
@@ -39,7 +39,7 @@ export function PrivacyPolicyPage() {
         </section>
 
         <section className="space-y-2">
-          <h2 className="text-lg font-semibold text-[#252A27]">
+          <h2 className="text-lg font-semibold text-[#252A27] dark:text-[#E8EEE9]">
             4. How Data Is Protected
           </h2>
           <p>
@@ -48,7 +48,7 @@ export function PrivacyPolicyPage() {
         </section>
 
         <section className="space-y-2">
-          <h2 className="text-lg font-semibold text-[#252A27]">
+          <h2 className="text-lg font-semibold text-[#252A27] dark:text-[#E8EEE9]">
             5. Third-Party Services Used
           </h2>
           <p>
@@ -57,7 +57,7 @@ export function PrivacyPolicyPage() {
         </section>
 
         <section className="space-y-2">
-          <h2 className="text-lg font-semibold text-[#252A27]">
+          <h2 className="text-lg font-semibold text-[#252A27] dark:text-[#E8EEE9]">
             6. Deleting Your Information
           </h2>
           <p>
@@ -65,8 +65,8 @@ export function PrivacyPolicyPage() {
           </p>
         </section>
 
-        <section className="space-y-2 pt-4 border-t border-[#DCE7DE]">
-          <p className="text-xs text-[#252A27]/65">
+        <section className="space-y-2 pt-4 border-t border-[#DCE7DE] dark:border-[#354239]">
+          <p className="text-xs text-[#252A27]/65 dark:text-[#A6B2A8]/80">
             This Privacy Policy describes MediCycle’s current technical practices honestly and does not constitute formal legal advice or represent third-party regulatory certifications.
           </p>
         </section>

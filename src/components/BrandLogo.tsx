@@ -3,8 +3,12 @@ interface BrandLogoProps {
 }
 
 export function BrandLogo({ inverted = false }: BrandLogoProps) {
-  const strokeColor = inverted ? '#F8F8F3' : '#214E3D';
-  const textColor = inverted ? 'text-[#F8F8F3]' : 'text-[#252A27]';
+  const strokeClass = inverted
+    ? 'stroke-[#F8F8F3]'
+    : 'stroke-[#214E3D] dark:stroke-[#7BAE8D]';
+  const textColor = inverted
+    ? 'text-[#F8F8F3]'
+    : 'text-[#252A27] dark:text-[#E8EEE9]';
 
   return (
     <span className="inline-flex items-center gap-2.5 select-none whitespace-nowrap shrink-0">
@@ -20,14 +24,14 @@ export function BrandLogo({ inverted = false }: BrandLogoProps) {
           cx="14"
           cy="14"
           r="11"
-          stroke={strokeColor}
+          className={strokeClass}
           strokeWidth="2"
           strokeDasharray="48 16"
           strokeLinecap="round"
         />
         <path
           d="M14 9.5V18.5M9.5 14H18.5"
-          stroke={strokeColor}
+          className={strokeClass}
           strokeWidth="2"
           strokeLinecap="round"
         />

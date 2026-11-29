@@ -1,4 +1,5 @@
 @import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
 
 @theme {
   --color-forest: #214E3D;
@@ -13,10 +14,30 @@
 }
 
 @layer base {
+  :root {
+    --mc-bg: #F8F8F3;
+    --mc-card: #FFFFFF;
+    --mc-text: #252A27;
+    --mc-text-muted: #5C6560;
+    --mc-primary: #214E3D;
+    --mc-border: #DCE7DE;
+    color-scheme: light;
+  }
+
+  .dark {
+    --mc-bg: #151B18;
+    --mc-card: #202923;
+    --mc-text: #E8EEE9;
+    --mc-text-muted: #A6B2A8;
+    --mc-primary: #7BAE8D;
+    --mc-border: #354239;
+    color-scheme: dark;
+  }
+
   html {
     font-family: var(--font-sans);
-    background-color: #F8F8F3;
-    color: #252A27;
+    background-color: var(--mc-bg);
+    color: var(--mc-text);
   }
 
   h1, h2, h3, h4 {

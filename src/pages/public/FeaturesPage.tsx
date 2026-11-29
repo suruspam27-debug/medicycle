@@ -50,10 +50,10 @@ export function FeaturesPage() {
   return (
     <div className="max-w-6xl mx-auto px-4 sm:px-6 py-16 space-y-12">
       <div className="max-w-2xl space-y-4">
-        <h1 className="font-display text-3xl sm:text-4xl font-bold text-[#252A27] text-balance">
+        <h1 className="font-display text-3xl sm:text-4xl font-bold text-[#252A27] dark:text-[#E8EEE9] text-balance">
           Features
         </h1>
-        <p className="text-base text-[#252A27]/75 leading-relaxed">
+        <p className="text-base text-[#252A27]/75 dark:text-[#A6B2A8] leading-relaxed">
           Every feature in MediCycle is focused on helping households track expiry dates accurately and manage disposal responsibly.
         </p>
       </div>
@@ -64,13 +64,15 @@ export function FeaturesPage() {
           return (
             <div
               key={feat.title}
-              className="p-6 rounded-md border border-[#DCE7DE] bg-white space-y-3"
+              className="p-6 rounded-md border border-[#DCE7DE] dark:border-[#354239] bg-white dark:bg-[#202923] space-y-3"
             >
-              <div className="w-10 h-10 rounded-md bg-[#DCE7DE]/60 text-[#214E3D] flex items-center justify-center">
+              <div className="w-10 h-10 rounded-md bg-[#DCE7DE]/60 dark:bg-[#7BAE8D]/15 text-[#214E3D] dark:text-[#7BAE8D] flex items-center justify-center">
                 <Icon className="w-5 h-5" />
               </div>
-              <h2 className="text-lg font-semibold text-[#252A27]">{feat.title}</h2>
-              <p className="text-sm text-[#252A27]/75 leading-relaxed">
+              <h2 className="text-lg font-semibold text-[#252A27] dark:text-[#E8EEE9]">
+                {feat.title}
+              </h2>
+              <p className="text-sm text-[#252A27]/75 dark:text-[#A6B2A8] leading-relaxed">
                 {feat.description}
               </p>
             </div>

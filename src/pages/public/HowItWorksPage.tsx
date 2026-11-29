@@ -36,10 +36,10 @@ export function HowItWorksPage() {
   return (
     <div className="max-w-5xl mx-auto px-4 sm:px-6 py-16 space-y-12">
       <div className="max-w-2xl space-y-4">
-        <h1 className="font-display text-3xl sm:text-4xl font-bold text-[#252A27] text-balance">
+        <h1 className="font-display text-3xl sm:text-4xl font-bold text-[#252A27] dark:text-[#E8EEE9] text-balance">
           How MediCycle Works
         </h1>
-        <p className="text-base text-[#252A27]/75 leading-relaxed">
+        <p className="text-base text-[#252A27]/75 dark:text-[#A6B2A8] leading-relaxed">
           A straightforward workflow built around accuracy, household privacy, and responsible medicine disposal awareness.
         </p>
       </div>
@@ -50,17 +50,19 @@ export function HowItWorksPage() {
           return (
             <div
               key={step.number}
-              className="p-6 sm:p-8 rounded-md border border-[#DCE7DE] bg-white grid grid-cols-1 md:grid-cols-12 gap-6 items-start"
+              className="p-6 sm:p-8 rounded-md border border-[#DCE7DE] dark:border-[#354239] bg-white dark:bg-[#202923] grid grid-cols-1 md:grid-cols-12 gap-6 items-start"
             >
               <div className="md:col-span-3 flex items-center gap-3">
-                <span className="text-xs font-semibold px-2.5 py-1 rounded border border-[#DCE7DE] bg-[#F8F8F3] text-[#214E3D] tabular-nums">
+                <span className="text-xs font-semibold px-2.5 py-1 rounded border border-[#DCE7DE] dark:border-[#354239] bg-[#F8F8F3] dark:bg-[#151B18] text-[#214E3D] dark:text-[#7BAE8D] tabular-nums">
                   Step {step.number}
                 </span>
-                <Icon className="w-5 h-5 text-[#214E3D]" />
+                <Icon className="w-5 h-5 text-[#214E3D] dark:text-[#7BAE8D]" />
               </div>
               <div className="md:col-span-9 space-y-2">
-                <h2 className="text-xl font-semibold text-[#252A27]">{step.title}</h2>
-                <p className="text-sm sm:text-base text-[#252A27]/75 leading-relaxed">
+                <h2 className="text-xl font-semibold text-[#252A27] dark:text-[#E8EEE9]">
+                  {step.title}
+                </h2>
+                <p className="text-sm sm:text-base text-[#252A27]/75 dark:text-[#A6B2A8] leading-relaxed">
                   {step.description}
                 </p>
               </div>
@@ -72,7 +74,7 @@ export function HowItWorksPage() {
       <div className="pt-4">
         <Link
           to="/sign-up"
-          className="inline-flex items-center gap-2 px-5 py-3 text-sm font-medium rounded-md bg-[#214E3D] text-[#F8F8F3] hover:bg-[#193C2F] whitespace-nowrap shrink-0"
+          className="inline-flex items-center gap-2 px-5 py-3 text-sm font-medium rounded-md bg-[#214E3D] text-[#F8F8F3] hover:bg-[#193C2F] dark:bg-[#7BAE8D] dark:text-[#151B18] dark:hover:bg-[#8DC09F] whitespace-nowrap shrink-0"
         >
           Create Your Account
           <ArrowRight className="w-4 h-4" />

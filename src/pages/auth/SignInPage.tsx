@@ -84,13 +84,13 @@ export function SignInPage() {
 
   return (
     <div className="max-w-md mx-auto px-4 py-16">
-      <div className="p-8 bg-white border border-[#DCE7DE] rounded-md shadow-sm space-y-6">
+      <div className="p-8 bg-white dark:bg-[#202923] border border-[#DCE7DE] dark:border-[#354239] rounded-md shadow-sm space-y-6">
         <div className="space-y-2">
           <BrandLogo />
-          <h1 className="font-display text-2xl font-bold text-[#252A27] pt-2">
+          <h1 className="font-display text-2xl font-bold text-[#252A27] dark:text-[#E8EEE9] pt-2">
             {mode === 'signin' ? 'Sign in to MediCycle' : 'Reset your password'}
           </h1>
-          <p className="text-sm text-[#252A27]/70">
+          <p className="text-sm text-[#252A27]/70 dark:text-[#A6B2A8]">
             {mode === 'signin'
               ? 'Access your personal medicine inventory and expiry alerts.'
               : 'Enter your email address to receive a password recovery link.'}
@@ -100,13 +100,13 @@ export function SignInPage() {
         {!isSupabaseConfigured && <SupabaseSetupNotice />}
 
         {error && (
-          <div className="p-3 rounded-md bg-[#C65B55]/10 border border-[#C65B55]/30 text-sm text-[#9B352F]">
+          <div className="p-3 rounded-md bg-[#C65B55]/10 dark:bg-[#C65B55]/20 border border-[#C65B55]/30 dark:border-[#C65B55]/45 text-sm text-[#9B352F] dark:text-[#F08A84]">
             {error}
           </div>
         )}
 
         {message && (
-          <div className="p-3 rounded-md bg-[#DCE7DE]/60 border border-[#214E3D]/25 text-sm text-[#214E3D]">
+          <div className="p-3 rounded-md bg-[#DCE7DE]/60 dark:bg-[#7BAE8D]/15 border border-[#214E3D]/25 dark:border-[#7BAE8D]/35 text-sm text-[#214E3D] dark:text-[#96C8A7]">
             {message}
           </div>
         )}
@@ -114,20 +114,24 @@ export function SignInPage() {
         {mode === 'signin' ? (
           <form onSubmit={handleSignIn} className="space-y-4">
             <div>
-              <label className="block text-sm font-medium mb-1">Email</label>
+              <label className="block text-sm font-medium text-[#252A27] dark:text-[#E8EEE9] mb-1">
+                Email
+              </label>
               <input
                 type="email"
                 value={email}
                 onChange={(e) => setEmail(e.target.value)}
                 required
-                className="w-full px-3 py-2 text-sm border border-[#DCE7DE] rounded-md focus:outline-none focus:border-[#214E3D]"
+                className="w-full px-3 py-2 text-sm bg-white dark:bg-[#151B18] text-[#252A27] dark:text-[#E8EEE9] placeholder:text-[#252A27]/45 dark:placeholder:text-[#A6B2A8]/60 border border-[#DCE7DE] dark:border-[#354239] rounded-md focus:outline-none focus:border-[#214E3D] dark:focus:border-[#7BAE8D]"
                 placeholder="you@example.com"
               />
             </div>
 
             <div>
               <div className="flex items-center justify-between mb-1">
-                <label className="block text-sm font-medium">Password</label>
+                <label className="block text-sm font-medium text-[#252A27] dark:text-[#E8EEE9]">
+                  Password
+                </label>
                 <button
                   type="button"
                   onClick={() => {
@@ -135,7 +139,7 @@ export function SignInPage() {
                     setError(null);
                     setMessage(null);
                   }}
-                  className="text-xs text-[#214E3D] hover:underline"
+                  className="text-xs text-[#214E3D] dark:text-[#7BAE8D] hover:underline"
                 >
                   Forgot password?
                 </button>
@@ -145,14 +149,14 @@ export function SignInPage() {
                 value={password}
                 onChange={(e) => setPassword(e.target.value)}
                 required
-                className="w-full px-3 py-2 text-sm border border-[#DCE7DE] rounded-md focus:outline-none focus:border-[#214E3D]"
+                className="w-full px-3 py-2 text-sm bg-white dark:bg-[#151B18] text-[#252A27] dark:text-[#E8EEE9] border border-[#DCE7DE] dark:border-[#354239] rounded-md focus:outline-none focus:border-[#214E3D] dark:focus:border-[#7BAE8D]"
               />
             </div>
 
             <button
               type="submit"
               disabled={loading || !isSupabaseConfigured}
-              className="w-full py-2.5 text-sm font-medium rounded-md bg-[#214E3D] text-[#F8F8F3] hover:bg-[#193C2F] disabled:opacity-60"
+              className="w-full py-2.5 text-sm font-medium rounded-md bg-[#214E3D] text-[#F8F8F3] hover:bg-[#193C2F] dark:bg-[#7BAE8D] dark:text-[#151B18] dark:hover:bg-[#8DC09F] disabled:opacity-60"
             >
               {loading ? 'Signing in...' : 'Sign In'}
             </button>
@@ -160,13 +164,15 @@ export function SignInPage() {
         ) : (
           <form onSubmit={handlePasswordReset} className="space-y-4">
             <div>
-              <label className="block text-sm font-medium mb-1">Email</label>
+              <label className="block text-sm font-medium text-[#252A27] dark:text-[#E8EEE9] mb-1">
+                Email
+              </label>
               <input
                 type="email"
                 value={email}
                 onChange={(e) => setEmail(e.target.value)}
                 required
-                className="w-full px-3 py-2 text-sm border border-[#DCE7DE] rounded-md focus:outline-none focus:border-[#214E3D]"
+                className="w-full px-3 py-2 text-sm bg-white dark:bg-[#151B18] text-[#252A27] dark:text-[#E8EEE9] placeholder:text-[#252A27]/45 dark:placeholder:text-[#A6B2A8]/60 border border-[#DCE7DE] dark:border-[#354239] rounded-md focus:outline-none focus:border-[#214E3D] dark:focus:border-[#7BAE8D]"
                 placeholder="you@example.com"
               />
             </div>
@@ -174,7 +180,7 @@ export function SignInPage() {
             <button
               type="submit"
               disabled={loading || !isSupabaseConfigured}
-              className="w-full py-2.5 text-sm font-medium rounded-md bg-[#214E3D] text-[#F8F8F3] hover:bg-[#193C2F] disabled:opacity-60"
+              className="w-full py-2.5 text-sm font-medium rounded-md bg-[#214E3D] text-[#F8F8F3] hover:bg-[#193C2F] dark:bg-[#7BAE8D] dark:text-[#151B18] dark:hover:bg-[#8DC09F] disabled:opacity-60"
             >
               {loading ? 'Sending link...' : 'Send Reset Link'}
             </button>
@@ -186,16 +192,19 @@ export function SignInPage() {
                 setError(null);
                 setMessage(null);
               }}
-              className="w-full py-2 text-sm font-medium rounded-md border border-[#DCE7DE] hover:bg-[#F8F8F3]"
+              className="w-full py-2 text-sm font-medium rounded-md border border-[#DCE7DE] dark:border-[#354239] text-[#252A27] dark:text-[#E8EEE9] hover:bg-[#F8F8F3] dark:hover:bg-[#354239]/40"
             >
               Back to Sign In
             </button>
           </form>
         )}
 
-        <div className="pt-4 border-t border-[#DCE7DE] text-center text-sm text-[#252A27]/70">
+        <div className="pt-4 border-t border-[#DCE7DE] dark:border-[#354239] text-center text-sm text-[#252A27]/70 dark:text-[#A6B2A8]">
           Don&apos;t have an account?{' '}
-          <Link to="/sign-up" className="font-medium text-[#214E3D] hover:underline">
+          <Link
+            to="/sign-up"
+            className="font-medium text-[#214E3D] dark:text-[#7BAE8D] hover:underline"
+          >
             Create one
           </Link>
         </div>
